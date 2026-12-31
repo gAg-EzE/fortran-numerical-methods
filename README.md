@@ -1,22 +1,24 @@
 # Numerical Methods in Modern Fortran
 
+> **Status:** only this README is online for now. The source code, results and figures described below have not been uploaded yet.
+
 Three small numerical-analysis programs written in Fortran 2008, each with built-in self-checks:
 
 1. **Bisection**: roots of a polynomial and of a transcendental equation.
 2. **Exponential from its Taylor series**, with a recursive factorial, and two ways to compute `cosh(1)`.
 3. **Explicit Euler and Heun** for two ODEs with known exact solutions, with a convergence study.
 
-Master 1 Physics (Optoelectronics), Université de Perpignan Via Domitia, Fortran programming course,
+Master 1 Optoelectronics and Photonics, Université de Lomé, Fortran programming course,
 by Komlan Gagnon and Kouyarowa Kondjou.
 
-![Convergence of Euler and Heun](figures/ode_convergence.png)
+<!-- ![Convergence of Euler and Heun](figures/ode_convergence.png) -->
 
 ## Build and run
 
 You need `gfortran` and `make`.
 
 ```bash
-git clone https://github.com/<your-username>/fortran-numerical-methods.git
+git clone https://github.com/GAG-EZE/fortran-numerical-methods.git
 cd fortran-numerical-methods
 make run      # compile (with -Wall -Wextra -std=f2008) and run the three programs
 make test     # same as run: each program stops with an error if its checks fail
@@ -81,7 +83,7 @@ The observed order of convergence, computed from the maximum error, tends to the
 | Euler | 1.00 | 1.00 | 1 |
 | Heun | 2.00 | 2.00 | 2 |
 
-![Numerical and exact solutions for h = 0.1](figures/ode_solutions.png)
+<!-- ![Numerical and exact solutions for h = 0.1](figures/ode_solutions.png) -->
 
 ## Layout
 
@@ -97,4 +99,4 @@ Makefile
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see LICENSE.
