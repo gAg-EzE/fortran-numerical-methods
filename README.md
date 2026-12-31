@@ -1,7 +1,5 @@
 # Numerical Methods in Modern Fortran
 
-> **Status:** only this README is online for now. The source code, results and figures described below have not been uploaded yet.
-
 Three small numerical-analysis programs written in Fortran 2008, each with built-in self-checks:
 
 1. **Bisection**: roots of a polynomial and of a transcendental equation.
@@ -11,7 +9,7 @@ Three small numerical-analysis programs written in Fortran 2008, each with built
 Master 1 Optoelectronics and Photonics, Université de Lomé, Fortran programming course,
 by Komlan Gagnon and Kouyarowa Kondjou.
 
-<!-- ![Convergence of Euler and Heun](figures/ode_convergence.png) -->
+![Convergence of Euler and Heun](figures/ode_convergence.png)
 
 ## Build and run
 
@@ -83,7 +81,7 @@ The observed order of convergence, computed from the maximum error, tends to the
 | Euler | 1.00 | 1.00 | 1 |
 | Heun | 2.00 | 2.00 | 2 |
 
-<!-- ![Numerical and exact solutions for h = 0.1](figures/ode_solutions.png) -->
+![Numerical and exact solutions for h = 0.1](figures/ode_solutions.png)
 
 ## Layout
 
@@ -99,4 +97,4 @@ Makefile
 
 ## License
 
-MIT, see LICENSE.
+MIT, see [LICENSE](LICENSE).
