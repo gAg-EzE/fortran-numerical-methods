@@ -6,7 +6,7 @@ Three small numerical-analysis programs written in Fortran 2008, each with built
 2. **Exponential from its Taylor series**, with a recursive factorial, and two ways to compute `cosh(1)`.
 3. **Explicit Euler and Heun** for two ODEs with known exact solutions, with a convergence study.
 
-Master 1 Physics (Optoelectronics), Université de Perpignan Via Domitia, Fortran programming course,
+Master 1 Optoelectronics and Photonics, Université de Lomé, Fortran programming course,
 by Komlan Gagnon and Kouyarowa Kondjou.
 
 ![Convergence of Euler and Heun](figures/ode_convergence.png)
@@ -16,7 +16,7 @@ by Komlan Gagnon and Kouyarowa Kondjou.
 You need `gfortran` and `make`.
 
 ```bash
-git clone https://github.com/<your-username>/fortran-numerical-methods.git
+git clone https://github.com/GAG-EZE/fortran-numerical-methods.git
 cd fortran-numerical-methods
 make run      # compile (with -Wall -Wextra -std=f2008) and run the three programs
 make test     # same as run: each program stops with an error if its checks fail
